@@ -1,0 +1,165 @@
+@import "tailwindcss";
+
+@import "@nuxt/ui";
+@source "../../../content/**/*";
+/* ========================= */
+/* LIGHT MODE (default) */
+/* ========================= */
+@theme static  {
+  /* PRIMARY */
+  --ui-color-primary-50:  #eef6fb;
+  --ui-color-primary-100: #d9ebf7;
+  --ui-color-primary-200: #b6d7ee;
+  --ui-color-primary-300: #84bce2;
+  --ui-color-primary-400: #4f9ad1;
+
+  --ui-color-primary-500: #146cab; /* patokan */
+
+  --ui-color-primary-600: #125f97;
+  --ui-color-primary-700: #0f4f7d;
+  --ui-color-primary-800: #0d4267;
+  --ui-color-primary-900: #0b3856;
+  --ui-color-primary-950: #072336;
+
+  
+
+
+--ui-color-spotify: #212121;
+
+
+
+
+ 
+}
+
+:root {
+  --ui-container: 90rem; 
+  --ui-border: var(--ui-color-neutral-300);
+  --ui-border-muted: var(--ui-color-neutral-200);
+  --ui-border-accented: var(--ui-color-neutral-300);
+  --ui-border-inverted: var(--ui-color-neutral-900);
+
+   --ui-text-dimmed: var(--ui-color-neutral-500);
+  --ui-text-muted: var(--ui-color-neutral-600);
+  --ui-text-toned: var(--ui-color-neutral-700);
+  --ui-text: var(--ui-color-neutral-800);
+  --ui-text-highlighted: var(--ui-color-neutral-900);
+  --ui-text-inverted: white;
+
+  --ui-bg: white;
+  --ui-bg-muted: var(--ui-color-neutral-50);
+  --ui-bg-elevated: var(--ui-color-neutral-200);
+  --ui-bg-accented: var(--ui-color-neutral-300);
+  --ui-bg-inverted: var(--ui-color-neutral-900);
+}
+.dark {
+  --ui-border: var(--ui-color-neutral-800);
+  --ui-border-muted: var(--ui-color-neutral-700);
+  --ui-border-accented: var(--ui-color-neutral-700);
+  --ui-border-inverted: white;
+
+   --ui-text-dimmed: var(--ui-color-neutral-500);
+  --ui-text-muted: var(--ui-color-neutral-400);
+  --ui-text-toned: var(--ui-color-neutral-300);
+  --ui-text: var(--ui-color-neutral-200);
+  --ui-text-highlighted: white;
+  --ui-text-inverted: var(--ui-color-neutral-900);
+
+  --ui-bg: var(--ui-color-neutral-900);
+  --ui-bg-muted: var(--ui-color-neutral-800);
+  --ui-bg-elevated: var(--ui-color-neutral-800);
+  --ui-bg-accented: var(--ui-color-neutral-700);
+  --ui-bg-inverted: white;
+}
+
+/* Semua code block (triple backtick) */
+pre {
+  background-color: var(--ui-color-neutral-100); /* hijau/netral */
+  color: #2c2c2c;            /* teks default terang */
+  padding: 1rem;             /* jarak di dalam box */
+  
+  overflow-x: auto;          /* scroll horizontal */
+  white-space: pre-wrap;     /* wrap teks jika panjang */
+  font-family: monospace;    /* font code */
+}
+
+.dark {
+  pre {
+  background-color: var(--ui-bg-elevated); /* hijau/netral */
+  color: #2c2c2c;            /* teks default terang */
+  padding: 1rem;             /* jarak di dalam box */
+  
+  overflow-x: auto;          /* scroll horizontal */
+  white-space: pre-wrap;     /* wrap teks jika panjang */
+  font-family: monospace;    /* font code */
+}
+/* Semua elemen scrollable */
+*::-webkit-scrollbar {
+  width: 12px;  /* scroll vertikal */
+  height: 12px; /* scroll horizontal */
+}
+
+/* Track scrollbar */
+*::-webkit-scrollbar-track {
+  background: var(--ui-color-neutral-900); /* warna default track */
+}
+
+/* Thumb scrollbar */
+*::-webkit-scrollbar-thumb {
+  background-color: var(--ui-color-neutral-800); /* warna default thumb */
+  border-radius: 0;       /* hilangkan rounded */
+}
+
+
+}
+
+/* Inline code (`code`) */
+code:not(pre code) {
+  padding: 0.02em 0.4em;
+  border-radius: 3px;
+  margin: 0 2px 0 2px;
+  font-family: monospace;
+  background-color: rgba(164, 164, 164, 0.2); /* optional agar kontras */
+  color: rgba(255, 0, 0, 0.8);
+}
+
+/* Inline code dark mode untuk Nuxt UI */
+html.dark code:not(pre code) { 
+  border-radius: 0.25rem;
+  font-family: monospace;
+  background-color: rgba(164, 164, 164, 0.2); /* merah transparan agar kontras */
+  color: #d47171; /* teks terang agar terbaca di dark mode */
+}
+
+
+
+
+ul li::marker {
+  color: var(--ui-color-neutral-700); /* bullet warna hijau */
+}
+
+
+
+
+
+/* Semua elemen scrollable */
+*::-webkit-scrollbar {
+  width: 12px;  /* scroll vertikal */
+  height: 12px; /* scroll horizontal */
+}
+
+/* Track scrollbar */
+*::-webkit-scrollbar-track {
+  background: var(--ui-color-neutral-100); /* warna default track */
+}
+
+/* Thumb scrollbar */
+*::-webkit-scrollbar-thumb {
+  background-color: var(--ui-color-neutral-200); /* warna default thumb */
+  border-radius: 0;       /* hilangkan rounded */
+}
+
+
+
+
+

@@ -1,0 +1,1 @@
+export const fallbackImage = '/images/default_image.webp'
